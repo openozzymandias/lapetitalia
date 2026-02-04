@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "git-workflows": {
+      "version": "1.0.0",
+      "installedAt": 1770212565669
+    },
+    "instagram": {
+      "version": "1.1.0",
+      "installedAt": 1770212606669
+    },
+    "search": {
+      "version": "1.0.0",
+      "installedAt": 1770212642640
+    },
+    "cc-godmode": {
+      "version": "5.11.1",
+      "installedAt": 1770213165974
+    },
+    "agentos": {
+      "version": "1.1.0",
+      "installedAt": 1770213167336
+    },
+    "openclaw-agent-optimize": {
+      "version": "1.0.0",
+      "installedAt": 1770213168816
+    },
+    "messari-btc-eth-tracker-teneo": {
+      "version": "1.0.5",
+      "installedAt": 1770213230503
+    },
+    "task-monitor": {
+      "version": "1.0.0",
+      "installedAt": 1770215092181
+    },
+    "task-status": {
+      "version": "1.0.0",
+      "installedAt": 1770215094555
+    }
+  }
+}
